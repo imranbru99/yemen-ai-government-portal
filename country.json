@@ -1,0 +1,587 @@
+{
+  "name": "Yemen",
+  "slug": "yemen",
+  "iso2": "YE",
+  "accent": "#CE1126",
+  "capital": "Sana'a",
+  "officialName": "Republic of Yemen",
+  "tagline": "Presidential Leadership Council and the recognised cabinet",
+  "population": "≈34 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Follows the Presidential Leadership Council and Prime Minister Shaya al-Zindani",
+    "Distinguishes Aden's recognised institutions from Sana'a",
+    "Routes by governorate and district"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "foreign",
+    "interior",
+    "defence"
+  ],
+  "nationalFocus": "Recognised health and education ministries, and civil records where the Aden government can receive them.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "District",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Aden",
+        "districts": [
+          {
+            "name": "Crater",
+            "areas": [
+              "Crater"
+            ]
+          },
+          {
+            "name": "Al Mansura",
+            "areas": [
+              "Al Mansura"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hadramawt",
+        "districts": [
+          {
+            "name": "Mukalla",
+            "areas": [
+              "Mukalla"
+            ]
+          },
+          {
+            "name": "Seiyun",
+            "areas": [
+              "Seiyun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marib",
+        "districts": [
+          {
+            "name": "Marib City",
+            "areas": [
+              "Marib"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Taiz",
+        "districts": [
+          {
+            "name": "Al Mudhaffar",
+            "areas": [
+              "Taiz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lahij",
+        "districts": [
+          {
+            "name": "Al Hawtah",
+            "areas": [
+              "Al Hawtah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shabwah",
+        "districts": [
+          {
+            "name": "Ataq",
+            "areas": [
+              "Ataq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Al Mahrah",
+        "districts": [
+          {
+            "name": "Al Ghaydah",
+            "areas": [
+              "Al Ghaydah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sana'a Governorate",
+        "districts": [
+          {
+            "name": "Hamdan",
+            "areas": [
+              "Hamdan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Republic in conflict. A Presidential Leadership Council is the recognised head of state and appoints the prime minister. Control of territory is divided.",
+  "executive": "Checked 2 December 2026: Rashad al-Alimi chairs the Presidential Leadership Council, the recognised head-of-state body. Shaya al-Zindani has been prime minister of the recognised government since 6 February 2026. The recognised institutions operate from Aden. Sana'a remains the constitutional capital.",
+  "repoDescription": "Citizen desk for Yemen following the recognised cabinet under Prime Minister Shaya al-Zindani and Presidential Leadership Council chairman Rashad al-Alimi. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.mofa-ye.org/",
+    "https://yemen-nic.info/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Public Health and Population",
+      "icon": "HeartPulse",
+      "description": "The recognised health ministry sets policy for hospitals and public health in areas the recognised government administers.",
+      "services": [
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is handled by Ministry of Public Health and Population for a resident of Yemen."
+        },
+        {
+          "name": "Essential medicines list",
+          "description": "Essential medicines list is handled by Ministry of Public Health and Population for a resident of Yemen."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Public Health and Population for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Hospital referral does not show the applicant in Yemen",
+        "Essential medicines list was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Health and Population record"
+      ],
+      "documentTips": [
+        "Start Hospital referral only after the identity document matches the spelling held by Ministry of Public Health and Population.",
+        "Keep the receipt for Essential medicines list; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Hospital referral",
+              "body": "Check that Ministry of Public Health and Population is the body that accepts Hospital referral for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Hospital referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The recognised education ministry covers schools and examinations where it can receive files.",
+      "services": [
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education for a resident of Yemen."
+        },
+        {
+          "name": "Examination session",
+          "description": "Examination session is handled by Ministry of Education for a resident of Yemen."
+        },
+        {
+          "name": "Teacher record",
+          "description": "Teacher record is handled by Ministry of Education for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "School certificate does not show the applicant in Yemen",
+        "Examination session was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start School certificate only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for Examination session; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School certificate",
+          "steps": [
+            {
+              "title": "Confirm School certificate",
+              "body": "Check that Ministry of Education is the body that accepts School certificate for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for School certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit School certificate and save the reference number. Use it if you later ask about Teacher record."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the recognised budget, customs and treasury payments. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "Tax registration is handled by Ministry of Finance for a resident of Yemen."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Yemen."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Tax registration does not show the applicant in Yemen",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Tax registration only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration",
+          "steps": [
+            {
+              "title": "Confirm Tax registration",
+              "body": "Check that Ministry of Finance is the body that accepts Tax registration for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax registration and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs the recognised missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Yemen."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Yemen."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Yemen",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The recognised interior ministry covers civil status and police in areas it administers.",
+      "services": [
+        {
+          "name": "Civil status extract",
+          "description": "Civil status extract is handled by Ministry of Interior for a resident of Yemen."
+        },
+        {
+          "name": "Identity document",
+          "description": "Identity document is handled by Ministry of Interior for a resident of Yemen."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Interior for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Civil status extract does not show the applicant in Yemen",
+        "Identity document was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Interior record"
+      ],
+      "documentTips": [
+        "Start Civil status extract only after the identity document matches the spelling held by Ministry of Interior.",
+        "Keep the receipt for Identity document; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil status extract",
+          "steps": [
+            {
+              "title": "Confirm Civil status extract",
+              "body": "Check that Ministry of Interior is the body that accepts Civil status extract for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil status extract. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil status extract and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "icon": "Shield",
+      "description": "Defence covers the recognised armed forces. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Service record",
+          "description": "Service record is handled by Ministry of Defence for a resident of Yemen."
+        },
+        {
+          "name": "Recruitment enquiry",
+          "description": "Recruitment enquiry is handled by Ministry of Defence for a resident of Yemen."
+        },
+        {
+          "name": "Military identification",
+          "description": "Military identification is handled by Ministry of Defence for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Service record does not show the applicant in Yemen",
+        "Recruitment enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence record"
+      ],
+      "documentTips": [
+        "Start Service record only after the identity document matches the spelling held by Ministry of Defence.",
+        "Keep the receipt for Recruitment enquiry; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service record",
+          "steps": [
+            {
+              "title": "Confirm Service record",
+              "body": "Check that Ministry of Defence is the body that accepts Service record for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Service record and save the reference number. Use it if you later ask about Military identification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers recognised courts and notaries. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Court filing",
+          "description": "Court filing is handled by Ministry of Justice for a resident of Yemen."
+        },
+        {
+          "name": "Notary act",
+          "description": "Notary act is handled by Ministry of Justice for a resident of Yemen."
+        },
+        {
+          "name": "Legal aid pointer",
+          "description": "Legal aid pointer is handled by Ministry of Justice for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Court filing does not show the applicant in Yemen",
+        "Notary act was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Court filing only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Notary act; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court filing",
+          "steps": [
+            {
+              "title": "Confirm Court filing",
+              "body": "Check that Ministry of Justice is the body that accepts Court filing for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court filing and save the reference number. Use it if you later ask about Legal aid pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "planning",
+      "name": "Ministry of Planning and International Cooperation",
+      "icon": "Briefcase",
+      "description": "Planning and international cooperation cover development projects and donor coordination.",
+      "services": [
+        {
+          "name": "Project registration",
+          "description": "Project registration is handled by Ministry of Planning and International Cooperation for a resident of Yemen."
+        },
+        {
+          "name": "Donor coordination note",
+          "description": "Donor coordination note is handled by Ministry of Planning and International Cooperation for a resident of Yemen."
+        },
+        {
+          "name": "Development plan extract",
+          "description": "Development plan extract is handled by Ministry of Planning and International Cooperation for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Project registration does not show the applicant in Yemen",
+        "Donor coordination note was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Planning and International Cooperation record"
+      ],
+      "documentTips": [
+        "Start Project registration only after the identity document matches the spelling held by Ministry of Planning and International Cooperation.",
+        "Keep the receipt for Donor coordination note; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Project registration",
+          "steps": [
+            {
+              "title": "Confirm Project registration",
+              "body": "Check that Ministry of Planning and International Cooperation is the body that accepts Project registration for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Project registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Project registration and save the reference number. Use it if you later ask about Development plan extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oil",
+      "name": "Ministry of Oil and Minerals",
+      "icon": "Factory",
+      "description": "Oil and minerals cover the recognised government's energy and mineral files. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Oil export query",
+          "description": "Oil export query is handled by Ministry of Oil and Minerals for a resident of Yemen."
+        },
+        {
+          "name": "Mineral licence",
+          "description": "Mineral licence is handled by Ministry of Oil and Minerals for a resident of Yemen."
+        },
+        {
+          "name": "Fuel allocation notice",
+          "description": "Fuel allocation notice is handled by Ministry of Oil and Minerals for a resident of Yemen."
+        }
+      ],
+      "commonIssues": [
+        "Oil export query does not show the applicant in Yemen",
+        "Mineral licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Oil and Minerals record"
+      ],
+      "documentTips": [
+        "Start Oil export query only after the identity document matches the spelling held by Ministry of Oil and Minerals.",
+        "Keep the receipt for Mineral licence; local counters in Yemen ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Oil export query",
+          "steps": [
+            {
+              "title": "Confirm Oil export query",
+              "body": "Check that Ministry of Oil and Minerals is the body that accepts Oil export query for a resident of Yemen, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Oil export query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Oil export query and save the reference number. Use it if you later ask about Fuel allocation notice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
